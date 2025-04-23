@@ -1,0 +1,7 @@
+Welcome to the cv-mamre-website wiki!
+CV. Mamre Nugraha Persada adalah perusahaan yang bergerak di bidang soil investigation yang berbasis di Indonesia. Perusahaan ini menyediakan berbagai layanan untuk analisis dan pengujian tanah yang penting untuk keperluan konstruksi, geoteknik, dan penelitian lingkungan. CV. Mamre Nugraha Persada didirikan dengan tujuan untuk memberikan solusi yang tepat dan profesional dalam sektor pengujian tanah, dengan berfokus pada kualitas dan akurasi data yang diperlukan dalam perencanaan dan pembangunan infrastruktur.
+
+Layanan yang ditawarkan oleh perusahaan ini mencakup berbagai jenis pengujian tanah, antara lain bore machine, DCPT (Dynamic Cone Penetrometer Test), sondir, hand bore, hammer test, topografi, bore pile, CBR test (California Bearing Ratio), quarry test, test pit, sand cone, serta pengujian laboratorium tanah. Semua layanan ini ditujukan untuk memberikan data yang akurat mengenai sifat fisik dan mekanik tanah yang sangat penting dalam perencanaan dan pelaksanaan proyek konstruksi.
+
+CV. Mamre Nugraha Persada juga memiliki sertifikasi di bidang geoteknik dan keselamatan kerja (SKK K3) yang memastikan bahwa setiap proyek yang dikerjakan perusahaan ini memenuhi standar keselamatan yang ketat. Dengan pengalaman dan keahlian di bidang konstruksi dan geoteknik, perusahaan ini turut berperan dalam mendukung pembangunan infrastruktur yang aman dan berkualitas di Indonesia.
+
